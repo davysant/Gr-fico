@@ -1,1 +1,1 @@
-# Gr-fico
+# Gráfico
